@@ -1,16 +1,8 @@
 {
   "username": "Kekkan74",
-  "updated_at": "2026-12-08 10:29:37 UTC",
+  "updated_at": "2026-12-09 10:38:36 UTC",
   "total_repos_tracked": 6,
   "recent_commits": [
-    {
-      "repo": "gen_effects",
-      "sha": "43f7c08",
-      "type": "FEAT",
-      "message": "fix(shaders,exporter,ui): address code review findings (trails, additive glow, vec4 coercion, HLSL intrinsics, loop persistence, viewport clear)",
-      "date": "2026-11-23T15:41:13Z",
-      "url": "https://github.com/Kekkan74/gen_effects/commit/43f7c08"
-    },
     {
       "repo": "data_voley",
       "sha": "57bcf13",
@@ -18,6 +10,30 @@
       "message": "feat(setting): detect best and worst settings with exact set and video MM:SS timestamps",
       "date": "2026-11-17T16:24:51Z",
       "url": "https://github.com/Kekkan74/data_voley/commit/57bcf13"
+    },
+    {
+      "repo": "data_voley",
+      "sha": "6db2535",
+      "type": "FEAT",
+      "message": "feat(tactical): support 3-0 in Municipal 3-set format, multimodal SetBoundaryDetector, 7-0 streak preservation, and RotationFault resync",
+      "date": "2026-11-17T16:13:16Z",
+      "url": "https://github.com/Kekkan74/data_voley/commit/6db2535"
+    },
+    {
+      "repo": "data_voley",
+      "sha": "8ad489f",
+      "type": "FEAT",
+      "message": "feat(k1): add chained K1/K2 tactical sequence, advanced analytics, VisionDetectorPort, JSONL dataset exporter, and 3-click UI",
+      "date": "2026-11-17T15:53:28Z",
+      "url": "https://github.com/Kekkan74/data_voley/commit/8ad489f"
+    },
+    {
+      "repo": "data_voley",
+      "sha": "31c9abc",
+      "type": "FEAT",
+      "message": "feat(scoreboard): add point-by-point set score progression (1-0, 2-0...) curve and timeline",
+      "date": "2026-11-17T13:10:02Z",
+      "url": "https://github.com/Kekkan74/data_voley/commit/31c9abc"
     },
     {
       "repo": "CenterLock",
@@ -34,22 +50,6 @@
       "message": "feat(stealth): add Stealth & Anonymity Engine with URL tracking stripper, anti-fingerprinting and Tor SOCKS5 support",
       "date": "2026-11-06T00:51:03Z",
       "url": "https://github.com/Kekkan74/Sitecrack/commit/420d883"
-    },
-    {
-      "repo": "socket_pocket",
-      "sha": "0e57b72",
-      "type": "SYNC",
-      "message": "chore(rename): rename project and references to socket_pocket",
-      "date": "2026-11-02T23:24:12Z",
-      "url": "https://github.com/Kekkan74/socket_pocket/commit/0e57b72"
-    },
-    {
-      "repo": "PokeStat",
-      "sha": "98e62c4",
-      "type": "FEAT",
-      "message": "feat(ui): overhaul team dashboard visual hierarchy and accessibility for instant readability",
-      "date": "2026-11-02T19:48:03Z",
-      "url": "https://github.com/Kekkan74/PokeStat/commit/98e62c4"
     }
   ]
 }
