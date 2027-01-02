@@ -1,8 +1,16 @@
 {
   "username": "Kekkan74",
-  "updated_at": "2027-01-01 06:03:46 UTC",
+  "updated_at": "2027-01-02 05:34:04 UTC",
   "total_repos_tracked": 6,
   "recent_commits": [
+    {
+      "repo": "data_voley",
+      "sha": "5a249d5",
+      "type": "SYNC",
+      "message": "chore(release): establish Gitflow workflow, SemVer 0.1.0 baseline, and CI on develop",
+      "date": "2027-01-01T14:23:32Z",
+      "url": "https://github.com/Kekkan74/data_voley/commit/5a249d5"
+    },
     {
       "repo": "gen_effects",
       "sha": "43f7c08",
@@ -10,14 +18,6 @@
       "message": "fix(shaders,exporter,ui): address code review findings (trails, additive glow, vec4 coercion, HLSL intrinsics, loop persistence, viewport clear)",
       "date": "2026-11-23T15:41:13Z",
       "url": "https://github.com/Kekkan74/gen_effects/commit/43f7c08"
-    },
-    {
-      "repo": "data_voley",
-      "sha": "57bcf13",
-      "type": "FEAT",
-      "message": "feat(setting): detect best and worst settings with exact set and video MM:SS timestamps",
-      "date": "2026-11-17T16:24:51Z",
-      "url": "https://github.com/Kekkan74/data_voley/commit/57bcf13"
     },
     {
       "repo": "CenterLock",
